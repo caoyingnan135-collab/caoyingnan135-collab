@@ -25,7 +25,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| [calllog-generator](https://github.com/caoyingnan135-collab/calllog-generator) | 通话记录生成器 · 免 Root 直写系统通话记录（时长/日期/运营商自动识别），[一键下载安装包](https://github.com/caoyingnan135-collab/calllog-generator/releases/download/v1.2.1/calllog-generator-v1.2.1.apk) |
+| [calllog-generator](https://github.com/caoyingnan135-collab/calllog-generator) | 通话记录生成器 · 免 Root 直写系统通话记录（时长/日期/运营商自动识别），[一键下载安装包](https://github.com/caoyingnan135-collab/calllog-generator/releases/download/v1.3.0/calllog-generator-v1.3.0.apk) |
 
 ### 🖥️ 备份与还原
 
